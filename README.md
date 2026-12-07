@@ -18,17 +18,28 @@
 
 我是**披花沐雪**，一名计算机专业的学生，坐标四川成都，本科在读。
 
-我平时喜欢写代码，也喜欢写博客。博客在 [crq.homes](https://crq.homes)，记录一些技术笔记与生活思考。
+平时喜欢写代码，也喜欢写博客。博客在 [crq.homes](https://crq.homes)，记录一些技术笔记与生活思考。最近主要在做 **Agent Skills**、**全栈 Web** 和 **Android** 相关的个人项目。
 
 ## 最近在做
 
-- **[CRQHOMES](https://github.com/CnRuQi/CRQHOMES)** —— 一个前后端分离的个人博客系统，枯木冷茶主题 · `Vue 3` `Vite` `Express` `SQLite`
-- **[GuardPass](https://github.com/CnRuQi/GuardPass)** —— Android 本地密码管理应用，加密存储 + WebDAV 同步 · `Kotlin` `Jetpack Compose` `Room`
-- **[DailyHabitTrackingAPP](https://github.com/CnRuQi/DailyHabitTrackingAPP)** —— 每日习惯追踪应用，打卡日历与成就徽章 · `Java` `Android` `SQLite`
-- **[MoodNotes](https://github.com/CnRuQi/MoodNotes)** —— 纯前端匿名便签墙，数据只留在浏览器本地 · `HTML` `CSS` `Vanilla JS`
+### Agent Skills
 
-如果你对我的项目感兴趣，欢迎 star 或提 issue。
+- **[ai-fullstack-prr](https://github.com/CnRuQi/ai-fullstack-prr)** —— 面向 AI 编程与全栈 Web/API 项目的生产就绪评审（PRR）技能，内置零依赖静态预检脚本与 6 层防御门禁 · `Agent Skills` `Python`
+- **[ui-ux-all-pro-max](https://github.com/CnRuQi/ui-ux-all-pro-max)** —— 面向 Agent Skills 1.0 的 UI/UX 设计、重设计与深度审计技能，覆盖四类界面模式、WCAG 2.2 AA、中文排版与确定性验证脚本 · `Agent Skills` `Node.js`
+- **[browser-all](https://github.com/CnRuQi/browser-all)** —— 统一浏览器自动化、网页抓取与 DevTools 调试路由技能，按任务调度 Moli、`agent-browser`、`ego-browser` 与 Chrome DevTools MCP 等后端 · `Agent Skills` `MCP`
+- **[ai-low-low](https://github.com/CnRuQi/ai-low-low)** —— 中英双语去 AI 写作痕迹与合规改写技能，提供五层痕迹重构及零依赖定量扫描、事实核对脚本 · `Agent Skills` `Python`
 
-在这里，我更新自己对计算机学习的实践，以及一些日常思考。
+### Web
 
-同步一下：https://github.com/CnRuQi
+- **[CRQHOMES](https://github.com/CnRuQi/CRQHOMES)**（[crq.homes](https://crq.homes)）—— 前后端分离的个人博客系统，枯木冷茶主题、暗色模式、全文搜索与全栈安全防护 · `Vue 3` `Vite` `Pinia` `Express 5` `SQLite`
+- **[FilmAlbum](https://github.com/CnRuQi/FilmAlbum)**（[fa.crq.homes](https://fa.crq.homes)）—— 纯静态无依赖胶片放映网页，票根影院暗场视觉，支持素材自动探测、双缓冲切格与 82 帧定格 · `HTML` `CSS` `Vanilla JS`
+- **[MoodNotes](https://github.com/CnRuQi/MoodNotes)**（[bq.crq.homes](https://bq.crq.homes)）—— 单文件「心事借阅卡」心情记录板，图书馆借书卡风格，纯浏览器本地存储，支持拖拽、多步撤销、检索与 JSON 备份 · `HTML` `CSS` `Vanilla JS`
+
+### Android
+
+- **[GuardPass](https://github.com/CnRuQi/GuardPass)** —— 本地优先的 Android 密码管理应用，支持 AES-GCM 加密存储、生物识别锁与 WebDAV 加密同步 · `Kotlin` `Jetpack Compose` `Room`
+- **[DailyHabitTrackingAPP](https://github.com/CnRuQi/DailyHabitTrackingAPP)** —— 「小日常」每日习惯追踪应用，Kotlin + Jetpack Compose 重构，支持打卡日历、统计成就、每日提醒与旧版数据迁移 · `Kotlin` `Jetpack Compose` `Room` `DataStore`
+
+---
+
+如果你对这些项目感兴趣，欢迎 Star 或提 Issue。在这里，我会持续更新自己对计算机学习的实践，以及一些日常思考。
