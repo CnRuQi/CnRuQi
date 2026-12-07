@@ -26,8 +26,9 @@
 
 - **[ai-fullstack-prr](https://github.com/CnRuQi/ai-fullstack-prr)** —— 面向 AI 编程与全栈 Web/API 项目的生产就绪评审（PRR）技能，内置零依赖静态预检脚本与 6 层防御门禁 · `Agent Skills` `Python`
 - **[ui-ux-all-pro-max](https://github.com/CnRuQi/ui-ux-all-pro-max)** —— 面向 Agent Skills 1.0 的 UI/UX 设计、重设计与深度审计技能，覆盖四类界面模式、WCAG 2.2 AA、中文排版与确定性验证脚本 · `Agent Skills` `Node.js`
-- **[browser-all](https://github.com/CnRuQi/browser-all)** —— 统一浏览器自动化、网页抓取与 DevTools 调试路由技能，按任务调度 Moli、`agent-browser`、`ego-browser` 与 Chrome DevTools MCP 等后端 · `Agent Skills` `MCP`
-- **[ai-low-low](https://github.com/CnRuQi/ai-low-low)** —— 中英双语去 AI 写作痕迹与合规改写技能，提供五层痕迹重构及零依赖定量扫描、事实核对脚本 · `Agent Skills` `Python`
+- **[browser-all](https://github.com/CnRuQi/browser-all)** —— 跨平台、多 Agent 统一浏览器自动化、网页抓取与 DevTools 调试路由技能，提供三套场景搭配与引导式安装，按任务调度 Moli、`agent-browser`、`ego-browser` 与 Chrome DevTools MCP 等后端 · `Agent Skills` `MCP`
+- **[ai-low-low](https://github.com/CnRuQi/ai-low-low)** —— 中英双语去 AI 写作痕迹与合规改写技能（v2.5），提供编码卫生预检、五维深层重构、两阶段双降门禁及零依赖定量扫描与事实核对脚本 · `Agent Skills` `Python`
+- **[cdcas-format](https://github.com/CnRuQi/cdcas-format)** —— 成都文理学院本科毕业论文（设计）全周期写作、排版与终审技能，覆盖选题开题、十大反常识格式硬规、系统建模测试、2026 维普查重/AIGC 政策与胶装归档（tips：带往届论文一起食用更佳） · `Agent Skills` `Markdown`
 
 ### Web
 
