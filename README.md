@@ -18,7 +18,7 @@
 
 我是**披花沐雪**，一名计算机专业的学生，坐标四川成都，本科在读。
 
-平时喜欢写代码，也喜欢写博客。博客在 [crq.homes](https://crq.homes)，记录一些技术笔记与生活思考。最近主要在做 **Agent Skills**、**全栈 Web** 和 **Android** 相关的个人项目。
+平时喜欢写代码，也喜欢写博客。博客在 [crq.homes](https://crq.homes)，记录一些技术笔记与生活思考。最近主要在做 **AI Agent / Agent Skills**、**全栈 Web** 和 **Android** 相关的个人项目。
 
 ## 最近在做
 
@@ -29,6 +29,10 @@
 - **[browser-all](https://github.com/CnRuQi/browser-all)** —— 跨平台、多 Agent 统一浏览器自动化、网页抓取与 DevTools 调试路由技能，提供三套场景搭配与引导式安装，按任务调度 Moli、`agent-browser`、`ego-browser` 与 Chrome DevTools MCP 等后端 · `Agent Skills` `MCP`
 - **[ai-low-low](https://github.com/CnRuQi/ai-low-low)** —— 中英双语去 AI 写作痕迹与合规改写技能（v2.5），提供编码卫生预检、五维深层重构、两阶段双降门禁及零依赖定量扫描与事实核对脚本 · `Agent Skills` `Python`
 - **[cdcas-format](https://github.com/CnRuQi/cdcas-format)** —— 成都文理学院本科毕业论文（设计）全周期写作、排版与终审技能，覆盖选题开题、十大反常识格式硬规、系统建模测试、2026 维普查重/AIGC 政策与胶装归档（tips：带往届论文一起食用更佳） · `Agent Skills` `Markdown`
+
+### AI Agent
+
+- **[QQ-DSH-bot](https://github.com/CnRuQi/QQ-DSH-bot)** —— 基于 DeepSeek Harness（DSH）+ NapCat（OneBot 11）与 22 步幂等补丁链的 QQ 智能体可交接部署包（v1.0.0），内置面向 AI Coding Agent 的部署手册、单一事实来源配置渲染与跨平台 0-to-1 Linux 运维套件 · `AI Agent` `Python` `Node.js` `Docker`
 
 ### Web
 
